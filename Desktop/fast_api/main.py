@@ -48,6 +48,8 @@ def patients_sort(sort_by: str = Query(..., description= 'sort on the basis of h
     
     sorted_data = sorted(data.values(),key=lambda x : x.get(sort_by ,0),reverse = sort_order)
     return sorted_data
+
+
         
     
 
