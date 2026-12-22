@@ -10,14 +10,14 @@
         "verdict": "Obese"
     },
     "P002": {
-        "name": "Ravi mehta",
+        "name": "Mahadev",
         "city": "Mumbai",
-        "age": 35,
-        "gender": "male",
-        "height": 1.75,
-        "weight": 85,
-        "bmi": 27.76,
-        "verdict": "Overweight"
+        "age": 1,
+        "gender": "Male",
+        "weight": 1.0,
+        "height": 1.0,
+        "bmi": 1,
+        "verdict": "underweight"
     },
     "P003": {
         "name": "Sneha Kulkarni",
@@ -34,7 +34,7 @@
         "city": "Bangalore",
         "age": 40,
         "gender": "male",
-        "hlight": 1.8,
+        "height": 1.8,
         "weight": 95,
         "bmi": 29.32,
         "verdict": "Overweight"
@@ -48,15 +48,5 @@
         "weight": 75,
         "bmi": 31.22,
         "verdict": "Obese"
-    },
-    "P006": {
-        "name": "Joh Doe",
-        "city": "New1 York",
-        "age": 1,
-        "gender": "Male",
-        "weight": 70.52,
-        "height": 175.0,
-        "bmi": 0,
-        "verdict": "underweight"
     }
 }
